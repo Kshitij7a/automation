@@ -1,0 +1,16 @@
+# Ignore the real credentials file
+job_scraper/.env
+
+# Ignore the deduplication store (it is machine-specific)
+job_scraper/seen_jobs.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
