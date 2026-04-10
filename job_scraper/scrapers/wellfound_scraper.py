@@ -129,7 +129,7 @@ def _parse_page(html: str, limit: int) -> list[dict]:
     return jobs
 
 
-def _parse_role(role, company: str) -> dict | None:
+def _parse_role(role: "BeautifulSoup", company: str) -> dict | None:
     """Extract fields from a single Wellfound role element."""
     try:
         # Title

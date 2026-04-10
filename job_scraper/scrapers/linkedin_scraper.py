@@ -72,7 +72,7 @@ def scrape_linkedin(keyword: str, location: str, max_results: int) -> list[dict]
     return jobs
 
 
-def _parse_card(card) -> dict | None:
+def _parse_card(card: "BeautifulSoup") -> dict | None:
     """Extract job fields from a single LinkedIn card HTML element."""
     try:
         # Job title

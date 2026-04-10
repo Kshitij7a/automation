@@ -66,7 +66,7 @@ def _fetch_listings(url: str, limit: int) -> list[dict]:
     return listings
 
 
-def _parse_card(card) -> dict | None:
+def _parse_card(card: "BeautifulSoup") -> dict | None:
     """Extract fields from a single Internshala listing card."""
     try:
         # Title
